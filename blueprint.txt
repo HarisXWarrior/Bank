@@ -1,0 +1,66 @@
+🏦 Mini Bank System (FINAL IMPROVED – with Loop)
+🧠 Ab loop kahan use hoga?
+
+👉 “Multiple transactions” ke liye
+
+Matlab user 1–3 baar:
+
+deposit kare
+ya withdraw kare
+
+aur har baar system update ho.
+
+🔥 Updated Project Flow
+1️⃣ Input
+name
+age
+starting balance
+2️⃣ Dictionary
+
+Account store karo:
+
+name
+age
+balance
+3️⃣ Tuple (fixed bank info)
+bank name
+branch code
+4️⃣ Set (services)
+ATM
+Online banking
+Mobile app
+5️⃣ 🔁 LOOP (IMPORTANT PART)
+
+👉 user se 3 transactions lo:
+
+Har round me:
+
+poochho: deposit ya withdraw
+amount lo
+balance update karo
+6️⃣ List (transactions log)
+
+Har transaction ko list me save karo:
+
+"Deposited 500"
+"Withdraw 200"
+7️⃣ If/Else (inside loop + final check)
+agar withdraw > balance → reject
+final balance check:
+< 1000 → Low balance
+else → Healthy
+🧠 Simple samajh:
+Concept	Use
+Loop	3 transactions repeat karne ke liye
+List	transaction history
+Dict	account data
+Tuple	fixed bank info
+Set	services
+🔥 Real meaning of this project:
+
+“Ek mini ATM system jisme real banking logic simulate ho raha hai”
+
+💡 Ab difference samjho:
+
+❌ pehle: separate examples
+✔ ab: sab ek system me connected
